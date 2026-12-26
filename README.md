@@ -4,6 +4,10 @@ A searchable catalogue of AI in agriculture: research and models, open software 
 
 First pass compiled 28 October 2026 from web sources. Each entry links to where it came from.
 
+## Live page
+
+https://andyau.github.io/ag-ai-atlas/
+
 ## Use
 
 Open `index.html` in a browser. There is no build step. Fonts load from Google Fonts and fall back to system fonts offline.
