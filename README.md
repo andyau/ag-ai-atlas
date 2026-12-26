@@ -48,4 +48,4 @@ Then run `node scripts/validate.js`. It checks required fields, allowed types, `
 
 ## Known gaps
 
-Livestock health and genetics, Earth-observation and forecasting models, regulation and data ownership, horticulture and viticulture vision, and more Australian startups. Several 2026 items are preprints or press coverage and need checking before citing.
+Livestock genetics and breeding AI, Australian Earth-observation platforms and operational forecasting, overseas farm data rules and state-level data rules, protected cropping and robotic harvesting, and Australian startups without announced funding. Several 2025 and 2026 items are preprints or press coverage and need checking before citing.

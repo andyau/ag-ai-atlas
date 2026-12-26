@@ -230,9 +230,9 @@
       "Australia"
     ],
     "date": "2025-11",
-    "summary": "Queensland maker of autonomous crop robots on an open platform, founded by growers Andrew and Jocie Bate. Won Agritech of the Year and entered the Hall of Fame at the 2025 Australian Agritech Awards. An aggregator reports a $30M Series B in November 2025.",
-    "url": "https://finder.techleap.nl/news/feed/swarmfarm-robotics-raises-30m-funding",
-    "source": "Techleap (single source)"
+    "summary": "Queensland maker of autonomous crop robots on an open platform, founded by growers Andrew and Jocie Bate. Won Agritech of the Year and entered the Hall of Fame at the 2025 Australian Agritech Awards. Raised a $30 million Series B led by Edaphon, with the Clean Energy Finance Corporation, QIC and Artesian, to scale production and expand into North America.",
+    "url": "https://www.smartcompany.com.au/startupsmart/swarmfarm-robotics-30-million-raise-series-b/",
+    "source": "SmartCompany"
   },
   {
     "title": "FarmerChat by Digital Green",
@@ -466,5 +466,336 @@
     "summary": "Coverage of a review in Agriculture that maps AI applications across farming and warns that scarce, large, well-annotated datasets limit robust models.",
     "url": "https://www.devdiscourse.com/article/technology/3676679-future-of-farming-goes-high-tech-key-ai-trends-powering-agricultural-innovation",
     "source": "Devdiscourse"
+  },
+  {
+    "title": "Optiweigh in-paddock weighing",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026",
+    "summary": "Portable solar-powered platform that weighs cattle or sheep in the paddock as they visit a supplement point, with data sent to a cloud dashboard. A NSW DPI listing says about 350 units have been sold since first sales in 2019, by a six-person team in Armidale. A Victorian case study reports a payback of under two years.",
+    "url": "https://www.agtech.dpi.nsw.gov.au/collections/vendor-optiweigh",
+    "source": "NSW DPI AgTech"
+  },
+  {
+    "title": "CSIRO sheep liveweight and fleece weight system",
+    "type": "Research",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-07",
+    "summary": "Two-year project co-funded by MLA, AWI and CSIRO. Sensors capture 3D images of sheep, and AI and computer vision estimate body volume, liveweight and fleece weight, linked to each animal's electronic ID tag. An early prototype was tested in a yard at Chiswick Research Station.",
+    "url": "https://www.csiro.au/en/news/All/News/2026/July/Measuring-sheep-live-weight",
+    "source": "CSIRO"
+  },
+  {
+    "title": "Agscent",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-07",
+    "summary": "Australian company with an AI platform that interprets chemical signatures in breath and air to monitor livestock. Raised A$5 million in July 2026 at a reported valuation of A$26.9 million. Has partnered with Optiweigh on methane measurement.",
+    "url": "https://itbrief.com.au/story/agscent-raises-aud-5-million-to-boost-ai-scent-tech",
+    "source": "IT Brief Australia"
+  },
+  {
+    "title": "Farmbot remote water monitoring raise",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-08",
+    "summary": "Raised $22 million for remote water monitoring on farms, with investors including the Cultiv8 Livestock Technology Fund, set up with Meat & Livestock Australia, and Macdoch Ventures. The company says remote monitoring, sensing and AI integration are core infrastructure for livestock operations.",
+    "url": "https://www.sustainabilitymatters.net.au/content/water/news/-22m-raised-to-improve-remote-water-monitoring-on-farms-333826779",
+    "source": "Sustainability Matters"
+  },
+  {
+    "title": "The New Agricultural Playbook: 7 moves reshaping Aussie farms",
+    "type": "Outlook",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-04",
+    "summary": "Commonwealth Bank article on Australian producers adopting solar virtual fencing and in-paddock weighing. It says Halter's smart collars are on more than 750,000 cows across Australia, New Zealand and the United States.",
+    "url": "https://www.commbank.com.au/business/brighter-perspectives/new-agri-playbook-reshaping-aussie-farms.html",
+    "source": "CommBank"
+  },
+  {
+    "title": "Computer vision for cattle health and welfare monitoring",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Review in Sensors of YOLO, CNN, transformer and 3D imaging methods. It reports accuracy above 90% in many studies for body condition score, lameness, weight, oestrus, breathing and behaviour detection, and aims to lower barriers to adoption.",
+    "url": "https://www.mdpi.com/1424-8220/26/13/4271",
+    "source": "MDPI Sensors"
+  },
+  {
+    "title": "Multimodal AI for early detection of dairy cow health disorders",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-01",
+    "summary": "Framework that combines milking system data, internal sensors and thermal camera imagery to detect health problems such as mastitis in real time. Targets veterinarian-confirmed conditions. Published in Animals.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12896773",
+    "source": "Animals via PubMed Central"
+  },
+  {
+    "title": "Digital twins in livestock science",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-02",
+    "summary": "Frontiers in Veterinary Science review of how machine learning supports digital twins of animals for prediction, optimisation and simulation, drawing on in-field monitoring, on-animal devices, IoT and genomic prediction.",
+    "url": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.1744053/full",
+    "source": "Frontiers in Veterinary Science"
+  },
+  {
+    "title": "AlphaEarth Foundations",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2025-07",
+    "summary": "Google DeepMind embedding field model that combines spatial, temporal and multi-source satellite data into a general representation for mapping. The authors report it consistently outperformed other featurisation approaches on a diverse set of mapping tests without retraining.",
+    "url": "https://arxiv.org/pdf/2507.22291",
+    "source": "arXiv 2507.22291"
+  },
+  {
+    "title": "Harvesting AlphaEarth: agricultural benchmark",
+    "type": "Research",
+    "regions": [
+      "North America"
+    ],
+    "date": "2025-12",
+    "summary": "Tests AlphaEarth embeddings on three agricultural downstream tasks in the United States. The embeddings are 64-dimensional, 10 m annual layers from 2017 to 2024, available through Google Earth Engine. Preprint.",
+    "url": "https://arxiv.org/abs/2601.00857v1",
+    "source": "arXiv 2601.00857"
+  },
+  {
+    "title": "Prithvi-EO-2.0",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2024-12",
+    "summary": "NASA and IBM geospatial foundation model trained on 4.2 million time series from the Harmonized Landsat and Sentinel-2 archive at 30 m, with temporal and location embeddings. Reported 8% better than Prithvi-EO-1.0 across GEO-Bench tasks. General Earth observation model, not agriculture-specific.",
+    "url": "https://arxiv.org/pdf/2412.02732",
+    "source": "arXiv 2412.02732"
+  },
+  {
+    "title": "EU MARS crop yield forecasting system",
+    "type": "Program & policy",
+    "regions": [
+      "Europe"
+    ],
+    "date": "2026",
+    "summary": "The European Commission's Joint Research Centre has run a crop yield forecasting system since 1992. It combines satellite observation, weather data, crop growth modelling and expert knowledge, and publishes a monthly MARS Bulletin. The JRC is testing AI and machine learning to improve forecast accuracy.",
+    "url": "https://joint-research-centre.ec.europa.eu/scientific-activities/crop-monitoring-and-yield-forecasting_en",
+    "source": "European Commission JRC"
+  },
+  {
+    "title": "Wheat yield forecasts with seasonal climate models and LSTM",
+    "type": "Research",
+    "regions": [
+      "North America"
+    ],
+    "date": "2025",
+    "summary": "Feeds ECMWF seasonal climate forecasts into LSTM networks to forecast county-level wheat yield across the US Great Plains. Finds forecasts issued at the right time, even as short as 16 days, can improve sub-national yield forecasts.",
+    "url": "https://elib.dlr.de/216576",
+    "source": "DLR / Computers and Electronics in Agriculture"
+  },
+  {
+    "title": "Seasonal crop yield early warning for rainfed agriculture",
+    "type": "Research",
+    "regions": [
+      "Africa"
+    ],
+    "date": "2026-09",
+    "summary": "Conference abstract describing a system that combines bias-corrected SEAS5 seasonal forecasts with the LPJmL crop model to produce ensemble yield forecasts in Ghana, Kenya and Zimbabwe, delivered through an interactive dashboard. Process-based rather than machine learning. Not peer-reviewed.",
+    "url": "https://meetingorganizer.copernicus.org/EMS2026/EMS2026-498.html",
+    "source": "EMS Annual Meeting 2026"
+  },
+  {
+    "title": "Australian Farm Data Code",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2020",
+    "summary": "Voluntary code from the National Farmers' Federation, funded by the Australian Government, setting principles for how technology providers collect, use and share farm data. Covers Farm Data, Private Data and Public Data. A second edition has since been published.",
+    "url": "https://nff.org.au/programs/australian-farm-data-code/",
+    "source": "National Farmers' Federation"
+  },
+  {
+    "title": "Farm Data Code audit report: Environmental Accounting Platform",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-03",
+    "summary": "Example of the Code's audit process. Agricultural Innovation Australia's carbon calculator platform was audited against the Code's principles on 3 March 2026, with the audit valid to March 2027. Shows how a provider's compliance is reported publicly.",
+    "url": "https://nff.org.au/wp-content/uploads/2026/03/NFF-Farm-Data-Code-Audit-Report-AIA-EAP-030326.pdf",
+    "source": "National Farmers' Federation"
+  },
+  {
+    "title": "Australia's National AI Plan",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2025-12",
+    "summary": "Released 2 December 2025. Rather than mandatory guardrails for high-risk AI, the plan relies on existing technology-neutral laws. It funds an AI Safety Institute with A$29.9 million from early 2026.",
+    "url": "https://iapp.org/news/a/australia-unveils-ai-policy-roadmap",
+    "source": "IAPP"
+  },
+  {
+    "title": "DAFF AI transparency statement",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026",
+    "summary": "The Department of Agriculture, Fisheries and Forestry states it aligns its AI use with Australia's AI Ethics Principles and keeps an internal register of AI use cases to support governance, assurance and risk management.",
+    "url": "https://www.agriculture.gov.au/about/reporting/obligations/AI-transparency-statement",
+    "source": "Department of Agriculture, Fisheries and Forestry"
+  },
+  {
+    "title": "DAFF Enterprise Data Strategy 2026 to 2028",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026",
+    "summary": "The department's first enterprise data strategy, setting out plans to manage data as a strategic asset in an increasingly complex, data-rich environment.",
+    "url": "https://www.agriculture.gov.au/about/reporting/data-strategy",
+    "source": "Department of Agriculture, Fisheries and Forestry"
+  },
+  {
+    "title": "UC Vision: seeing through leaves",
+    "type": "Research",
+    "regions": [
+      "New Zealand"
+    ],
+    "date": "2026-07",
+    "summary": "University of Canterbury team uses cameras, lighting and an AI pipeline to digitally remove foliage and rebuild a 3D model of a plant, mounted on mobile systems that travel vineyard and orchard rows. The university reports fruit counts within about 2 to 3% of the true figure, against up to 23% error for manual sampling.",
+    "url": "https://www.canterbury.ac.nz/news-and-events/news/2026/ai-technology-sees-through-leaves-to-transform-horticulture-",
+    "source": "University of Canterbury"
+  },
+  {
+    "title": "Orchard Robotics",
+    "type": "Business",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Camera system that tracks fruit through the season and predicts orchard yields, used to plan labour, bins, storage and sales. The company reports yield prediction accuracy above 95%.",
+    "url": "https://www.freshplaza.com/europe/article/9869271/ai-camera-system-tracks-fruit-and-predicts-orchard-yields/",
+    "source": "FreshPlaza"
+  },
+  {
+    "title": "Polybee at Hort Connections 2025",
+    "type": "Business",
+    "regions": [
+      "Global"
+    ],
+    "date": "2025-06",
+    "summary": "Polybee presented drone and computer vision tools for yield forecasting and contactless pollination, reporting fruit count, ripeness, temperature and stress insights with over 95% accuracy. Presented in a Hort Innovation session on AI in horticulture.",
+    "url": "https://www.horticulture.com.au/News-and-events/Latest-news/2025/Harnessing-the-Power-of-AI-in-Horticulture-Highlights-from-Hort-Connections-2025",
+    "source": "Hort Innovation"
+  },
+  {
+    "title": "SAM3 adapted for 3D fruit counting",
+    "type": "Research",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-12",
+    "summary": "Western Sydney University, Tennessee State University and NSW DPI adapt a vision foundation model with cross-view contrastive learning and Hough voting to detect and locate fruit in 3D, aiming to avoid merging adjacent fruit in dense canopies. Published in Computers and Electronics in Agriculture.",
+    "url": "https://researchers.westernsydney.edu.au/en/publications/adapting-sam3-for-3d-fruit-counting-with-cross-view-contrastive-l/",
+    "source": "Western Sydney University"
+  },
+  {
+    "title": "The Yield and UTS: harvest prediction for Treasury Wine Estates",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2024-11",
+    "summary": "Australian start-up The Yield and the UTS Data Science Institute built AI prediction models from on-farm sensors to help winemakers time harvest across Treasury Wine Estates' 6,800+ hectares of vineyards in Australia and New Zealand.",
+    "url": "https://www.uts.edu.au/news/2024/11/ai-partnership-yields-bumper-harvest",
+    "source": "UTS"
+  },
+  {
+    "title": "Digital twins and AI assistants for vineyards and canola",
+    "type": "Research",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-02",
+    "summary": "Adelaide University project with Serafino Wines in McLaren Vale and Perennial Pasture Systems, Victorian canola growers, testing digital twins and AI assistants for disease decisions. Produced a disease distribution map of a 25-hectare vineyard. Cites canola disease losses of $131 million a year in Australia.",
+    "url": "https://adelaide.edu.au/about/news/2026/digital-twins-in-the-field-could-improve-crop-health/",
+    "source": "Adelaide University"
+  },
+  {
+    "title": "Imaging-based monitoring in precision viticulture",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Review in Artificial Intelligence in Agriculture of intelligent monitoring systems for vineyards. Points to future work on sensors balancing ease of use and accuracy, and on methods that generalise across vineyards.",
+    "url": "https://iris.poliba.it/retrieve/d58a63e0-94bc-40cb-858b-262a9921e644/2026_A_perspective_analysis_of_imaging-based_monitoring_systems_in_precision_viticulture_pdfeditoriale.pdf",
+    "source": "Artificial Intelligence in Agriculture"
+  },
+  {
+    "title": "Hort Innovation avocado orchard monitoring with AI and drones",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2025",
+    "summary": "Research project funded through the avocado levy and the Australian Government to build a commercial-scale tool for orchard-wide carbohydrate monitoring using AI and UAVs, aiming at more consistent yields and fruit development.",
+    "url": "https://www.horticulture.com.au/News-and-events/Latest-news/2025/Smart-farming-takes-root-new-tool-to-optimise-avocado-orchard-performance",
+    "source": "Hort Innovation"
+  },
+  {
+    "title": "BioScout",
+    "type": "Business",
+    "regions": [
+      "Australia",
+      "Europe"
+    ],
+    "date": "2026-08",
+    "summary": "AI-powered sensors that detect airborne fungal spores before symptoms show. Raised an A$6.75 million seed round co-led by Demea Sustainable Investment and Astanor. Runs about 250 sensors and plans 1,000 by 2029, with expansion in Europe.",
+    "url": "https://agfundernews.com/bioscout-raises-4-8m-for-early-warning-system-for-fungal-pathogens",
+    "source": "AgFunderNews"
+  },
+  {
+    "title": "Octopusbot",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-07",
+    "summary": "AI crop-forecasting company. Closed a seed round of about US$1 million on 28 July 2026 from Folklore Ventures and No Brand. Reported to have close to 100 business customers, including Elders.",
+    "url": "https://www.graincentral.com/news/briefs-octopusbot-raises-capital-grdc-invests-in-moa/",
+    "source": "Grain Central"
+  },
+  {
+    "title": "DataFarming raises $2.5M",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-05",
+    "summary": "Grain Central reports DataFarming has raised $2.5 million to accelerate technology deployment. The company won Agritech of the Year at the 2023 Australian Agritech Awards.",
+    "url": "https://www.graincentral.com/ag-tech/datafarming-raises-2-5m-to-accelerate-tech-deployment/",
+    "source": "Grain Central"
   }
 ]
