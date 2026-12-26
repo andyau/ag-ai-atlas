@@ -1,0 +1,470 @@
+[
+  {
+    "title": "AgriScienceFM",
+    "type": "Research",
+    "regions": [
+      "Europe"
+    ],
+    "date": "2026-06",
+    "summary": "Horizon Europe project building three open foundation models: AgriFM-E for satellite, weather, soil and phenology data, AgriFM-M for agronomy documents and advisory knowledge, and AgriFM-G for plant imaging and phenotyping. Includes an open benchmarking suite. Kicked off in Wageningen in June 2026.",
+    "url": "https://agriscience.fm.wur.nl/",
+    "source": "agriscience.fm.wur.nl"
+  },
+  {
+    "title": "Sinong agricultural LLM",
+    "type": "Research",
+    "regions": [
+      "Asia"
+    ],
+    "date": "2026-01",
+    "summary": "Nanjing Agricultural University released what it calls China's first open-source vertical LLM for general agriculture, covering animal science, agricultural economics, horticulture, smart agriculture and veterinary fields. Available on ModelScope and GitHub.",
+    "url": "https://global.chinadaily.com.cn/a/202601/13/WS69660c26a310d6866eb3376e.html",
+    "source": "China Daily"
+  },
+  {
+    "title": "Green Shield crop protection LLM",
+    "type": "Research",
+    "regions": [
+      "Asia"
+    ],
+    "date": "2026-05",
+    "summary": "Open-source LLM for pest and pesticide advice from Nanjing Agricultural University with more than 30 institutions. Reportedly trained on 2.5 billion tokens and cross-checks advice against the national pesticide registration database. Field trials planned.",
+    "url": "https://www.pulse.bot/agriculture/news/nanjing-agricultural-university-launches-green-shield-chinas-first-open-source-ai-model-for-crop-pro-9677670f-bf05-42c9-8a45-bbda996b1ed0/",
+    "source": "iGrow News via Pulse"
+  },
+  {
+    "title": "SPROUT diffusion foundation model",
+    "type": "Research",
+    "regions": [
+      "Asia"
+    ],
+    "date": "2026-01",
+    "summary": "Multi-crop vision foundation model pre-trained by diffusion denoising on 2.6 million agricultural images. The University of Tokyo group reports it beats web-pretrained and agricultural foundation models on downstream tasks at lower pre-training cost. Code and model are on GitHub.",
+    "url": "https://github.com/UTokyo-FieldPhenomics-Lab/SPROUT",
+    "source": "GitHub"
+  },
+  {
+    "title": "Agri-SAGE",
+    "type": "Research",
+    "regions": [
+      "Asia"
+    ],
+    "date": "2026-07",
+    "summary": "Closed-loop multi-agent LLM that validates its advisories against the APSIM crop simulator. Over a 10-year retrospective test in India, three reasoning methods all beat static package-of-practice baselines. Indian Institute of Science authors.",
+    "url": "https://arxiv.org/abs/2607.00454",
+    "source": "arXiv 2607.00454"
+  },
+  {
+    "title": "RAG advisory framework comparing four LLMs",
+    "type": "Research",
+    "regions": [
+      "Asia"
+    ],
+    "date": "2026-01",
+    "summary": "Retrieval-augmented advisory system over package-of-practice documents for maize, ragi, sweet potato, cotton and groundnut. Of four LLMs tested, Mistral and Qwen2.5 scored highest on relevance, quality and efficiency.",
+    "url": "https://doi.org/10.4081/jae.2026.1908",
+    "source": "Journal of Agricultural Engineering"
+  },
+  {
+    "title": "AgroBench",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2025-10",
+    "summary": "Expert-annotated benchmark for vision-language models: 203 crop categories, 682 diseases, 134 pests and 108 weeds across seven question-answer tasks. Published at ICCV 2025.",
+    "url": "https://arxiv.org/abs/2507.20519",
+    "source": "arXiv 2507.20519"
+  },
+  {
+    "title": "LeafNet and LeafMD plant disease datasets",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-07",
+    "summary": "LeafMD pairs 255,855 images and text across 37 crop species and 197 crop-disease classes. Across 16 vision-language models it found large gaps between coarse recognition and fine-grained pathology reasoning, and agriculture-adapted models beat several larger general ones.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.07.01.735881.full.pdf",
+    "source": "bioRxiv"
+  },
+  {
+    "title": "AgriChat and AgriMM benchmark",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-03",
+    "summary": "Multimodal LLM for agricultural image understanding, with a benchmark of 3,000+ classes and 607k question-answer pairs covering species ID, disease symptoms, counting and ripeness. Code and dataset are public.",
+    "url": "https://arxiv.org/html/2603.16934v1",
+    "source": "arXiv 2603.16934"
+  },
+  {
+    "title": "CDDMBench crop disease diagnosis",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2025-03",
+    "summary": "Multimodal benchmark and model for crop disease diagnosis, fine-tuned with LoRA across the visual encoder, adapter and language model. Dataset on GitHub.",
+    "url": "https://arxiv.org/html/2503.06973v1",
+    "source": "arXiv 2503.06973"
+  },
+  {
+    "title": "Review of agricultural AI agents",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Systematic review of agent architecture, business processes, key technologies and open problems for agricultural AI agents that perceive, call tools, plan and act.",
+    "url": "https://www.mdpi.com/2076-3417/16/11/5389",
+    "source": "MDPI Applied Sciences"
+  },
+  {
+    "title": "Perception-Decision-Execution review",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-02",
+    "summary": "Technical review framing agricultural intelligence as perception, decision and execution modules, with challenges and a roadmap. Preprint, not peer-reviewed.",
+    "url": "https://www.preprints.org/manuscript/202602.1901",
+    "source": "Preprints.org"
+  },
+  {
+    "title": "AgML",
+    "type": "Software & data",
+    "regions": [
+      "North America",
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Apache-2.0 Python library for agricultural machine learning (pip install agml). Standardised public datasets for classification, COCO-format detection and segmentation, TensorFlow and PyTorch support, and the iNatAg collection of 4 million+ images. Partly funded by the AI Institute for Food Systems.",
+    "url": "https://github.com/Project-AgML/AgML",
+    "source": "GitHub"
+  },
+  {
+    "title": "PlantCV",
+    "type": "Software & data",
+    "regions": [
+      "North America",
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Open-source image analysis package for plant phenotyping, with a modular workflow design, public image datasets and documentation. Maintained by the Danforth Center.",
+    "url": "https://plantcv.danforthcenter.org/",
+    "source": "plantcv.danforthcenter.org"
+  },
+  {
+    "title": "AgriBench and AgriEval benchmarks",
+    "type": "Software & data",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-04",
+    "summary": "Two LLM benchmarks cited in a 2026 phenotyping paper. AgriBench is hierarchical, from basic crop detection to high-stakes decisions. AgriEval has about 17,000 question-answer pairs across six categories from plant production to forestry.",
+    "url": "https://arxiv.org/html/2604.09907v1",
+    "source": "arXiv 2604.09907"
+  },
+  {
+    "title": "SwarmConnect",
+    "type": "Software & data",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2022",
+    "summary": "SwarmFarm's ecosystem and operating system for agtech developers, an open platform for building specialty robotics applications on its autonomous platform.",
+    "url": "https://www.swarmfarm.com/media/",
+    "source": "swarmfarm.com"
+  },
+  {
+    "title": "John Deere See & Spray",
+    "type": "Business",
+    "regions": [
+      "North America",
+      "Global"
+    ],
+    "date": "2025-11",
+    "summary": "Boom-mounted cameras trigger individual nozzles. Deere says it covered more than 5 million acres in 2025, and commissioned soybean studies showed an average yield gain of 2 bushels per acre over broadcast spraying. Sold with a pay-on-savings guarantee.",
+    "url": "https://roboticsandautomationnews.com/2025/11/05/john-deere-customers-use-autonomous-see-spray-technology-across-5-million-acres-in-2025/",
+    "source": "Robotics & Automation News"
+  },
+  {
+    "title": "John Deere See & Scout",
+    "type": "Business",
+    "regions": [
+      "North America"
+    ],
+    "date": "2026",
+    "summary": "For the 2027 season the sprayer cameras stay on whether or not spraying, producing weed pressure and stand count maps, starting with corn. Deere describes it as a step on the road to autonomy.",
+    "url": "https://www.croplife.com/management/croplife-retail-week-john-deeres-2027-tech-reveal-with-see-scout-ai-cameras-and-the-road-to-autonomy/",
+    "source": "CropLife"
+  },
+  {
+    "title": "Carbon Robotics",
+    "type": "Business",
+    "regions": [
+      "North America"
+    ],
+    "date": "2025-03",
+    "summary": "Laser weeding robots, plus Carbon AutoTractor: a kit for John Deere 6R and 8R tractors with remote operators who can step in when something unexpected appears.",
+    "url": "https://www.businesswire.com/news/home/20250331885666/en",
+    "source": "Business Wire"
+  },
+  {
+    "title": "Halter",
+    "type": "Business",
+    "regions": [
+      "Australia",
+      "North America"
+    ],
+    "date": "2026-03",
+    "summary": "Solar-powered smart collars for cattle enabling virtual fencing and monitoring. Founded in New Zealand. One industry list reports a $220M Series E at a $2B valuation in March 2026, and Crunchbase calls it the year's largest agtech round so far.",
+    "url": "https://agtech.folio3.com/blogs/top-12-agtech-companies/",
+    "source": "Folio3 AgTech"
+  },
+  {
+    "title": "SwarmFarm Robotics",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2025-11",
+    "summary": "Queensland maker of autonomous crop robots on an open platform, founded by growers Andrew and Jocie Bate. Won Agritech of the Year and entered the Hall of Fame at the 2025 Australian Agritech Awards. An aggregator reports a $30M Series B in November 2025.",
+    "url": "https://finder.techleap.nl/news/feed/swarmfarm-robotics-raises-30m-funding",
+    "source": "Techleap (single source)"
+  },
+  {
+    "title": "FarmerChat by Digital Green",
+    "type": "Business",
+    "regions": [
+      "Asia",
+      "Africa"
+    ],
+    "date": "2026-06",
+    "summary": "Multilingual, multimodal AI advisory for smallholders in India, Kenya, Nigeria, Ethiopia and Brazil, with expert-validated answers. The organisation reports more than 1.6 million farmers by June 2026 and plans to add agent actions.",
+    "url": "https://digitalgreen.org/about",
+    "source": "digitalgreen.org"
+  },
+  {
+    "title": "AGRIVI AI Engage",
+    "type": "Business",
+    "regions": [
+      "Europe"
+    ],
+    "date": "2026",
+    "summary": "Advisor that answers farmer questions on WhatsApp, Viber or web from an organisation's own knowledge base and routes harder ones to people. Named Agronomy Solution of the Year at the 2026 AgTech Breakthrough Awards. Results shown are the vendor's own.",
+    "url": "https://hr.linkedin.com/in/mariopilija",
+    "source": "LinkedIn post"
+  },
+  {
+    "title": "Intelinair AGMRI AI Agent",
+    "type": "Business",
+    "regions": [
+      "North America"
+    ],
+    "date": "2026",
+    "summary": "Question-and-answer agent inside the AGMRI platform giving advisors and growers field-level answers, including breakeven and profitability analysis. Live for existing customers in the 2026 season.",
+    "url": "https://igrownews.com/intelinair-partners-with-nvision-ag-to-enhance-nitrogen-management/",
+    "source": "iGrow News"
+  },
+  {
+    "title": "hexafarms",
+    "type": "Business",
+    "regions": [
+      "Europe"
+    ],
+    "date": "2026-10",
+    "summary": "Sensors, cameras and robots feeding crop monitoring, yield forecasting and pest detection for greenhouses. Raised EUR 4.8M in October 2026.",
+    "url": "https://vestbee.com/insights/articles/hexafarms-secures-4-8-m",
+    "source": "Vestbee"
+  },
+  {
+    "title": "Early-stage AI agtech raises, Q1 2026",
+    "type": "Business",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-03",
+    "summary": "Deal list including Biographica (AI crop traits), Amatera (AI and robotics for breeding), Kilter (weeding robots), Bindbridge (herbicide protein tools), BBLeap (plant-by-plant spraying) and Eternal.ag (greenhouse harvesting).",
+    "url": "https://newmarketpitch.com/blogs/news/agritech-list-deals",
+    "source": "Newmarket Pitch"
+  },
+  {
+    "title": "Australian Agritech Awards 2025",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2025-11",
+    "summary": "Winners and finalists give a map of local companies. Bitwise Agronomy uses AI and computer vision on crop video. Past Agritech of the Year winners include Optiweigh (2024) and DataFarming (2023).",
+    "url": "https://www.farmonline.com.au/story/8981247/full-list-of-australian-agritech-awards-winners-for-2025-revealed/",
+    "source": "Farm Online"
+  },
+  {
+    "title": "MEQ beef carcase grading camera",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2025-11",
+    "summary": "JBS Australia received approval to use MEQ's grading camera at three sites.",
+    "url": "https://www.farmingahead.com.au/tag/agtech",
+    "source": "Farming Ahead"
+  },
+  {
+    "title": "CSIRO Innovate to Grow",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026",
+    "summary": "Free program helping agrifood and agtech SMEs turn ideas into R&D projects. Has supported more than 800 SMEs. 2026 rounds opened for farm and food technology, Queensland and Western Australia.",
+    "url": "https://www.foodanddrinkbusiness.com.au/news/csiro-opens-wa-focused-innovate-to-grow-round",
+    "source": "Food & Drink Business"
+  },
+  {
+    "title": "GRDC TEKFARM Global",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2024",
+    "summary": "GRDC and Farmers2Founders scouting program bringing global agtech to Australian grain growers. A separate GRDC investment of $35M supports machinery automation and intelligent technology projects.",
+    "url": "https://agfundernews.com/?p=31144",
+    "source": "AgFunderNews"
+  },
+  {
+    "title": "National Digital Twin for agriculture",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-02",
+    "summary": "$15M AI and space project described as a sovereign, AI-enabled environment to model scenarios and test outcomes across productivity, resilience and policy.",
+    "url": "https://www.foodprocessing.com.au/content/food-design-research/news/-15m-ai-space-project-to-help-boost-australian-agriculture-537696644",
+    "source": "Food Processing"
+  },
+  {
+    "title": "CSIRO Ag2050: responsible AI in agriculture",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026",
+    "summary": "Work to compare Australia's agricultural AI innovation with other countries and set a vision for AI within the Ag2050 framework.",
+    "url": "https://research.csiro.au/ag2050/responsible-ai-in-agriculture",
+    "source": "CSIRO"
+  },
+  {
+    "title": "CSIRO digital agriculture research station",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-06",
+    "summary": "New $11.5M research station in southern NSW, delivered with GRDC support.",
+    "url": "https://www.australianmanufacturing.com.au/tag/farming-technologies",
+    "source": "Australian Manufacturing"
+  },
+  {
+    "title": "Inquiry into CSIRO cuts and agriculture",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-04",
+    "summary": "Inquiry heard that staffing reductions at CSIRO could affect agricultural research, which relies on co-investment from bodies such as GRDC.",
+    "url": "https://www.pulse.bot/agriculture/news/inquiry-hears-ag-will-not-escape-impact-of-diminished-csiro-f682f138-414c-4d31-a48b-081c4d5de341/",
+    "source": "Grain Central via Pulse"
+  },
+  {
+    "title": "Virtual fencing research on NT cattle stations",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2025-11",
+    "summary": "Charles Darwin University is evaluating virtual fences for Northern Territory cattle stations.",
+    "url": "https://www.farmingahead.com.au/tag/agtech",
+    "source": "Farming Ahead"
+  },
+  {
+    "title": "EvokeAG 2026",
+    "type": "Program & policy",
+    "regions": [
+      "Australia",
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Agrifood conference whose opening panel looked at what Australia must do to lead in the AI-driven industrial revolution. Largest edition to date.",
+    "url": "https://www.fruitnet.com/produce-plus/agrifood-leaders-gather-at-evokeag-2026-to-shape-the-future-of-farming/270649.article",
+    "source": "Fruitnet"
+  },
+  {
+    "title": "Agriculture in 2026: from AI hype to ROI",
+    "type": "Outlook",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026",
+    "summary": "Argues 2026 is a year of execution, driven by standardising data and helping crops survive extreme climate.",
+    "url": "https://www.icl-group.com/blog/agriculture-in-2026-moving-from-ai-hype-to-roi-resilience/",
+    "source": "ICL"
+  },
+  {
+    "title": "Six smart tech trends in agriculture, 2026",
+    "type": "Outlook",
+    "regions": [
+      "North America"
+    ],
+    "date": "2026",
+    "summary": "Industry CEOs on ROI-led adoption, field-ready and generative AI, connectivity, interoperability, accessible automation and retailers as data partners.",
+    "url": "https://www.croplife.com/?p=107143",
+    "source": "CropLife"
+  },
+  {
+    "title": "From digital to autonomous agronomy",
+    "type": "Outlook",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-07",
+    "summary": "Enterprise guide citing a bank analyst framing of the shift from AI as decision support to physical AI that perceives and acts in the field. Names LLM hallucination in high-stakes agronomy as the critical constraint.",
+    "url": "https://intellias.com/artificial-intelligence-in-agriculture",
+    "source": "Intellias"
+  },
+  {
+    "title": "Agtech funding and the move to agentic AI",
+    "type": "Outlook",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-05",
+    "summary": "Crunchbase data to 7 May 2026: $1.4B raised across 187 deals, against $4.4B across 784 deals in all of 2025 and a 2021 peak of $10.5B. Notes AI in agriculture moving from predictive to agentic.",
+    "url": "https://www.fertilizerdaily.com/20260515-agtech-vc-funding-2026-on-track-for-slight-decline-as-deal-count-falls-sharply-ai-not-filling-the-gap/",
+    "source": "Fertilizer Daily, from Crunchbase"
+  },
+  {
+    "title": "AI for smallholder farmers",
+    "type": "Outlook",
+    "regions": [
+      "Global"
+    ],
+    "date": "2025",
+    "summary": "Harvard essay on advisory, finance and market access for smallholders, and a proposed smallholder-owned agricultural AI data marketplace run through cooperatives.",
+    "url": "https://www.sir.advancedleadership.harvard.edu/articles/harnessing-ai-empower-smallholder-farmers-bridging-digital-divide-sustainable-growth",
+    "source": "Harvard SIR"
+  },
+  {
+    "title": "Data gap in smart agriculture AI",
+    "type": "Outlook",
+    "regions": [
+      "Global"
+    ],
+    "date": "2025",
+    "summary": "Coverage of a review in Agriculture that maps AI applications across farming and warns that scarce, large, well-annotated datasets limit robust models.",
+    "url": "https://www.devdiscourse.com/article/technology/3676679-future-of-farming-goes-high-tech-key-ai-trends-powering-agricultural-innovation",
+    "source": "Devdiscourse"
+  }
+]

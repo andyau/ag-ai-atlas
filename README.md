@@ -10,19 +10,41 @@ https://andyau.github.io/ag-ai-atlas/
 
 ## Use
 
-Open `index.html` in a browser. There is no build step. Fonts load from Google Fonts and fall back to system fonts offline.
+The page is `index.html`. It loads its entries from `data/entries.json`, so it needs a web server rather than a double-click on the file. GitHub Pages does this for you. To run it locally:
+
+```
+python3 -m http.server 8000
+```
+
+then open http://localhost:8000. There is no build step. Fonts load from Google Fonts and fall back to system fonts offline.
+
+## Files
+
+- `index.html`: the page (search, filters, layout)
+- `data/entries.json`: all entries
+- `scripts/validate.js`: checks the data file
 
 ## Adding entries
 
-Entries are objects in the `E` array inside the `<script>` block of `index.html`:
+Add an object to the array in `data/entries.json`:
 
-```js
-{t:"Title", k:"Research", r:["Australia"], d:"2026-06", s:"One or two sentence summary.", u:"https://source.example", n:"Source name"}
+```json
+{
+  "title": "Title",
+  "type": "Research",
+  "regions": ["Australia"],
+  "date": "2026-06",
+  "summary": "One or two sentence summary.",
+  "url": "https://source.example",
+  "source": "Source name"
+}
 ```
 
-- `k` is one of: Research, Software & data, Business, Program & policy, Outlook
-- `r` is a list of regions
-- `d` is `YYYY-MM` or `YYYY`
+- `type` is one of: Research, Software & data, Business, Program & policy, Outlook
+- `regions` is a list, for example Australia, Global, Europe, Asia, Africa, North America
+- `date` is `YYYY-MM` or `YYYY`
+
+Then run `node scripts/validate.js`. It checks required fields, allowed types, `https://` links and duplicate titles, and warns when a link is reused.
 
 ## Known gaps
 
