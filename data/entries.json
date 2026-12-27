@@ -797,5 +797,108 @@
     "summary": "Grain Central reports DataFarming has raised $2.5 million to accelerate technology deployment. The company won Agritech of the Year at the 2023 Australian Agritech Awards.",
     "url": "https://www.graincentral.com/ag-tech/datafarming-raises-2-5m-to-accelerate-tech-deployment/",
     "source": "Grain Central"
+  },
+  {
+    "title": "Halter raises AU$385M Series F",
+    "type": "Business",
+    "regions": [
+      "Australia",
+      "Global"
+    ],
+    "date": "2026-12",
+    "summary": "Halter, maker of solar-powered smart collars for virtual fencing and cattle monitoring, announced an AU$385 million Series F at an AU$8 billion post-money valuation, led by Blackbird. The company reports more than 2.5 million collars sold and more than 1.5 million km of virtual fence drawn; these figures are company-reported and not independently verified.",
+    "url": "https://www.kosmo.com.my/2026/12/15/halter-at-8b-raises-au385m-series-f-to-build-more-of-what-farmers-ask-for/",
+    "source": "Kosmo (press release)"
+  },
+  {
+    "title": "Farmers put AI and autonomy to the test in 2026",
+    "type": "Outlook",
+    "regions": [
+      "North America"
+    ],
+    "date": "2026-12",
+    "summary": "DTN reviews the year in on-farm AI: LLM-based assistants from John Deere and AGCO, AI spraying and retrofit autonomy kits. Deere says See & Spray covered about 6.5 million acres in 2026, and a Purdue poll of 400 farmers found 52% saw no meaningful benefit from AI. Vendor figures are company-reported.",
+    "url": "https://www.dtnpf.com/agriculture/web/AG/equipment/article/2026/12/18/farmers-put-ai-autonomy-test-2026",
+    "source": "DTN Progressive Farmer"
+  },
+  {
+    "title": "CSIRO Image2Biomass pasture prediction challenge",
+    "type": "Research",
+    "regions": [
+      "Australia",
+      "Global"
+    ],
+    "date": "2026-04",
+    "summary": "CSIRO, Google Australia and Meat & Livestock Australia ran a Kaggle competition to train models that estimate pasture biomass from photos, with a US$75,000 prize pool and entries from 109 countries. CSIRO says it will analyse the winning approaches and work with industry on practical tools.",
+    "url": "https://www.csiro.au/en/news/All/News/2026/April/New-AI-tools-find-smarter-ways-to-measure-pasture",
+    "source": "CSIRO"
+  },
+  {
+    "title": "CQUniversity and InFarm foundation models for Australian paddocks",
+    "type": "Research",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-07",
+    "summary": "CQUniversity researchers, with CSIRO's RUIC program, worked with Queensland agtech InFarm on foundation models trained on large volumes of unlabelled images to suit Australian conditions and low connectivity. InFarm claims its weed-detection platform can cut herbicide use by up to 95 per cent; this is a company figure.",
+    "url": "https://www.cqu.edu.au/news/1295299/cquniversity-researchers-help-teach-ai-to-see-the-australian-paddock",
+    "source": "CQUniversity"
+  },
+  {
+    "title": "Brumby cattle-herding drones raise A$1.2M seed",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2026-08",
+    "summary": "Brumby is building AI drones that locate and move cattle and can count animals, estimate weight and flag open gates or damaged fences. The company says one drone can handle herds of up to 2,000 and roughly halve mustering costs; this is a company claim from a single source, and the page gives inconsistent USD conversions.",
+    "url": "https://dealroom.co/news/146347-brumby-raises-a-1-2m-for-ai-drones-that-herd-cattle/",
+    "source": "Dealroom"
+  },
+  {
+    "title": "AI in animal breeding and genetics: applications and challenges",
+    "type": "Research",
+    "regions": [
+      "Global"
+    ],
+    "date": "2026-05",
+    "summary": "An ASAS interpretive summary by Morota and colleagues says AI in breeding has mostly been used for digital phenotyping from images, video and sensors, and that foundation models look promising for generating phenotypes. Combining AI with genomic prediction is still early, and applying it to tabular SNP data remains hard. This is a summary of the authors' article, not the paper itself.",
+    "url": "https://www.asas.org/taking-stock/blog-post/taking-stock/2026/05/21/interpretive-summary--artificial-intelligence-in-animal-breeding-and-genetics--applications--opportunities--and-challenges",
+    "source": "American Society of Animal Science"
+  },
+  {
+    "title": "Quad AI-ENGAGE agriculture projects",
+    "type": "Program & policy",
+    "regions": [
+      "Australia",
+      "Asia",
+      "North America"
+    ],
+    "date": "2026-02",
+    "summary": "CSIRO, India's ICAR, Japan's JST and the US NSF jointly funded six AI-ENGAGE projects, including orchard disease detection with drones, a pest and disease chatbot, soybean computer vision, and AI-driven genomic selection for wheat. The release does not state funding amounts.",
+    "url": "https://www.csiro.au/en/news/All/News/2026/February/AI-projects-for-future-ready-agriculture-under-Quad-initiative",
+    "source": "CSIRO"
+  },
+  {
+    "title": "GRDC Analytics for the Australian Grains Industry (AAGI)",
+    "type": "Program & policy",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2023-08",
+    "summary": "A five-year GRDC partnership with Curtin University, the University of Queensland and the University of Adelaide applying statistics, machine learning and data fusion to grains research. GRDC reports committing $36 million, with $56 million co-invested by the universities.",
+    "url": "https://groundcover.grdc.com.au/grdc/announcements/national-partnership-to-harness-analytics-for-grains-rd-and-e",
+    "source": "GRDC GroundCover"
+  },
+  {
+    "title": "Cropify AI grain grading raises A$2M",
+    "type": "Business",
+    "regions": [
+      "Australia"
+    ],
+    "date": "2024-09",
+    "summary": "Adelaide startup Cropify uses AI to grade grain, anchored by Mandalay Ventures with Hatcher+ contributing $850,000 in a $2 million round. The company says its approach is faster, more accurate and more objective than manual grading; these claims are not independently verified.",
+    "url": "https://www.forbes.com.au/news/entrepreneurs/aussie-ai-driven-grain-grading-company-cropify-reaps-2-million/",
+    "source": "Forbes Australia"
   }
 ]
